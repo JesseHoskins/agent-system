@@ -13,17 +13,12 @@
       "summary": "Workflows for keeping shareable outputs synced to one verified version."
     },
     {
-      "id": "shopping",
-      "title": "Shopping",
-      "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
-    },
-    {
       "id": "gaming",
       "title": "Gaming",
       "summary": "Game data lookups: live prices, crafts, and keep/sell checks from game APIs, on demand."
     }
   ],
-  "generated_at": "2026-12-25T20:49:14.220022+00:00",
+  "generated_at": "2026-12-25T21:06:01.078810+00:00",
   "summary": {
     "total": 14,
     "always_on": 8,
@@ -48,6 +43,10 @@
       "path": "skills/agent_output_review/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Review another agent's output for verified facts, gaps, and a clear verdict",
       "lines": 56,
       "est_tokens": 863,
@@ -59,11 +58,15 @@
       "slug": "automation_guard",
       "title": "Automation Guard",
       "category": "Work and knowledge",
-      "tier": "adapt-only",
+      "tier": "install-ready",
       "include_in_prompt": true,
       "path": "skills/automation_guard/SKILL.md",
       "install_package": "install/automation-guard-install.md",
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
       "lines": 50,
       "est_tokens": 931,
@@ -80,6 +83,10 @@
       "path": "skills/desktop_pc_control/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Control the user's Windows PC for native apps, monitor layouts, and canvas UIs",
       "lines": 34,
       "est_tokens": 693,
@@ -91,11 +98,16 @@
       "slug": "gemini_delegation",
       "title": "Gemini Delegation",
       "category": "Work and knowledge",
-      "tier": "adapt-only",
+      "tier": "install-ready",
       "include_in_prompt": true,
       "path": "skills/gemini_delegation/SKILL.md",
       "install_package": "install/gemini-delegation-install.md",
       "has_references": true,
+      "files": [
+        "SKILL.md",
+        "references/env-and-cli.md",
+        "skill.yaml"
+      ],
       "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
       "lines": 78,
       "est_tokens": 2190,
@@ -112,6 +124,11 @@
       "path": "skills/hands_off_approval_preflight/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        ".write-lock",
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Verify the real approval path before promising unattended or one-approval actions",
       "lines": 58,
       "est_tokens": 1178,
@@ -128,6 +145,11 @@
       "path": "skills/live_market_budgeting/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        ".write-lock",
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Price Path of Exile 2 trade buy lists and sell checks against verified currency holdings, live comps, and build fit",
       "lines": 80,
       "est_tokens": 2258,
@@ -139,11 +161,15 @@
       "slug": "memory_rules_audit",
       "title": "Memory & Rules Audit",
       "category": "Work and knowledge",
-      "tier": "adapt-only",
+      "tier": "install-ready",
       "include_in_prompt": false,
       "path": "skills/memory_rules_audit/SKILL.md",
       "install_package": "install/memory-rules-audit-install.md",
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
       "lines": 50,
       "est_tokens": 1140,
@@ -160,11 +186,16 @@
       "path": "skills/poe2_market/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "price.py",
+        "skill.yaml"
+      ],
       "description": "PoE2 currency/target prices via poe2scout, cached 1h, on-demand only",
       "lines": 7,
-      "est_tokens": 196,
+      "est_tokens": 212,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-25T20:36:09.356644+00:00",
+      "last_modified": "2026-12-25T21:05:50.919018+00:00",
       "flags": []
     },
     {
@@ -176,6 +207,10 @@
       "path": "skills/project_goal_setup/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Choose between a project goal and a side chat, then set up the approved option",
       "lines": 59,
       "est_tokens": 990,
@@ -192,6 +227,11 @@
       "path": "skills/shareable_ranking_pages/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        ".write-lock",
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Keep shareable and reference pages, recaps, images, links, and handoff files on one verified version",
       "lines": 78,
       "est_tokens": 1616,
@@ -208,6 +248,10 @@
       "path": "skills/shareable_skill_packaging/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Author lean skills and package generalized install guides for sharing",
       "lines": 53,
       "est_tokens": 1244,
@@ -224,6 +268,10 @@
       "path": "skills/side_chat_handoff/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Decide when to split off a side chat, seed it cleanly, and verify handoff",
       "lines": 62,
       "est_tokens": 852,
@@ -235,11 +283,15 @@
       "slug": "swarm",
       "title": "Swarm",
       "category": "Work and knowledge",
-      "tier": "adapt-only",
+      "tier": "install-ready",
       "include_in_prompt": true,
       "path": "skills/swarm/SKILL.md",
       "install_package": "install/swarm-install.md",
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
       "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
       "lines": 59,
       "est_tokens": 1530,
@@ -256,11 +308,17 @@
       "path": "skills/tarkov_data/SKILL.md",
       "install_package": null,
       "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml",
+        "state.template.md",
+        "tarkov.py"
+      ],
       "description": "Tarkov Season 2 item prices, keep/sell, crafts, ammo via tarkov.dev seasonal API, cached 30m, on-demand",
       "lines": 13,
-      "est_tokens": 448,
+      "est_tokens": 458,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-25T20:36:09.359734+00:00",
+      "last_modified": "2026-12-25T21:06:01.012301+00:00",
       "flags": []
     }
   ]

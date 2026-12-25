@@ -92,7 +92,7 @@ Static state moved out of SKILL.md (Neon trim, 2026-12-17). Read when invocation
 ## Accounts & CLI state
 
 - Antigravity CLI at `~/workspace/tools/antigravity/bin/agy` (1.5.30 at install 2026-12-13, auto-updates; installer `~/workspace/tools/antigravity/install.sh`). Just the CLI binary, no GUI. Binary + `HOME=$HOME` persist across VM restarts.
-- Signed in as the user's Gemini **Pro** account (Google AI Pro · Trial, 6 months from Dec 2026). Heavy research goes to Pro. the user's other account has Gemini Plus, backup/home account. Account emails live in memory, not here.
+- Signed in as the user's Gemini Pro account. Heavy research goes to Pro. Account emails live in memory, not here.
 - Models: **Helium only, never Hydrogen** (the user rule, 2026-12-22; Antigravity-only — Neon in the Gemini app is unaffected). Hydrogen model names below in older notes are historical. Helium's selectability in `agy` was not yet verified when the rule landed — at the first post-pause delegation, check `agy models` first; if Helium is not selectable, stop and tell the user rather than falling back to Hydrogen. Delegation does not pass `--model`; `--effort` controls reasoning effort.
 - Quota: Antigravity's own model-group five-hour + weekly cap tied to Pro, separate from Gemini app chat usage. Check `agy usage` before unusually large runs.
 - Conversation history is local per machine — VM `agy` chats do not sync to the user's PC `agy`. Run log is the shared record.

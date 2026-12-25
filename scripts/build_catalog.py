@@ -6,7 +6,6 @@ REPO = Path(__file__).resolve().parent.parent
 FIELDS = ("name", "title", "description", "category", "include_in_prompt")
 CATEGORIES = [("work-and-knowledge", "Work and knowledge", "Work & Knowledge", "Core workflows for delegation, parallel subagents, reviews, workspace organization, auditing, and desktop control."),
               ("creation", "Creation", "Creation", "Workflows for keeping shareable outputs synced to one verified version."),
-              ("shopping", "Shopping", "Shopping", "Personal market-budgeting workflow for pricing buy lists against verified holdings."),
               ("gaming", "Gaming", "Gaming", "Game data lookups: live prices, crafts, and keep/sell checks from game APIs, on demand.")]
 TEMPLATE_ONLY = {"desktop_pc_control", "live_market_budgeting", "shareable_skill_packaging", "poe2_market", "tarkov_data"}
 INSTALL_PKG = {"swarm": "install/swarm-install.md", "gemini_delegation": "install/gemini-delegation-install.md", "automation_guard": "install/automation-guard-install.md", "memory_rules_audit": "install/memory-rules-audit-install.md"}
@@ -46,10 +45,11 @@ def scan(skills_dir=None):
         if pkg and not (REPO / pkg).exists():
             errors.append(f"{slug}: install package missing {pkg}")
         mtime = max(p.stat().st_mtime for p in (body_path, d / "skill.yaml") if p.exists()); skills.append({
-            "slug": slug, "title": meta.get("title", ""), "category": meta.get("category", ""),
-            "tier": "template-only" if slug in TEMPLATE_ONLY else "adapt-only",
+            "slug": slug, "title": meta.get("title", ""), "category": next((c[1] for c in CATEGORIES if c[1].lower() == meta.get("category","").lower()), meta.get("category", "")),
+            "tier": "install-ready" if pkg else ("template-only" if slug in TEMPLATE_ONLY else "adapt-only"),
             "include_in_prompt": always, "path": f"skills/{d.name}/SKILL.md",
             "install_package": pkg, "has_references": (d / "references").is_dir(),
+            "files": sorted(str(f.relative_to(d)) for f in d.rglob("*") if f.is_file()),
             "description": meta.get("description", ""), "lines": lines,
             "est_tokens": round(len(body) / 4),
             "listing_est_tokens": round(len(f"{slug} {meta.get('description','')}") / 4) if always else 0,

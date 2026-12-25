@@ -24,7 +24,7 @@ Check CHANGELOG.md for breaking changes since the SHA I last trained from. Summa
 
 | Tier | Scope | Rule |
 |---|---|---|
-| **1 — Install-Ready** | [`install/`](install/) (5 packages) | Install via each file's prompt; check prerequisites; preserve local deviations. |
+| **1 — Install-Ready** | [`install/`](install/) (4 packages + agent-rules snippet) | Install via each file's prompt; check prerequisites; preserve local deviations. |
 | **2 — Adapt-Only** | General skills in [`skills/`](skills/) | Adapt to your setup, names, and tools. Never blind-copy. |
 | **3 — Template-Only** | Personal skills (e.g. `desktop_pc_control`, `live_market_budgeting`) | Mine patterns only. Do not install as-is. |
 
@@ -90,6 +90,7 @@ skills/
     SKILL.md         # Workflow, guardrails, verification
     skill.yaml       # Metadata + prompt-loading flag
     references/      # Optional just-in-time deep dives
+    *.py / state*    # Some skills ship scripts and a state file (see CATALOG.json files list)
 ```
 
 Not included: memory/identity files, credentials or sessions, logs, Space code, media.
@@ -110,7 +111,7 @@ python3 scripts/build_catalog.py   # validate + leak-scan + regenerate catalog
 
 Conventions: [`AGENTS.md`](AGENTS.md). Breaking changes: [`CHANGELOG.md`](CHANGELOG.md).
 
-Restore: copy `skills/*` to `~/workspace/custom-skills/`, `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` (executable; `agy` signed in separately). Verify discoverability and `include_in_prompt` flags.
+Restore: copy Tier 1/Tier 2 skills to `~/workspace/custom-skills/` and adapt; Tier 3 skills are templates — mine their patterns, do not copy as-is. Copy `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` (executable; `agy` signed in separately). Verify discoverability and `include_in_prompt` flags.
 
 ---
 
