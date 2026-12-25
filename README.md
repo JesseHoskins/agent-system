@@ -52,7 +52,7 @@ _Core workflows for delegation, parallel subagents, reviews, workspace organizat
 
 ### Creation
 
-_Workflows for building lean web interfaces and keeping shareable outputs synced to one verified version._
+_Workflows for keeping shareable outputs synced to one verified version._
 
 | Skill | When to use | Tier / Install |
 |---|---|---|

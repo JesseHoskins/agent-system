@@ -10,7 +10,7 @@
     {
       "id": "creation",
       "title": "Creation",
-      "summary": "Workflows for building lean web interfaces and keeping shareable outputs synced to one verified version."
+      "summary": "Workflows for keeping shareable outputs synced to one verified version."
     },
     {
       "id": "shopping",
@@ -23,7 +23,7 @@
       "summary": "Game data lookups: live prices, crafts, and keep/sell checks from game APIs, on demand."
     }
   ],
-  "generated_at": "2026-12-25T20:36:43.583365+00:00",
+  "generated_at": "2026-12-25T20:49:14.220022+00:00",
   "summary": {
     "total": 14,
     "always_on": 8,
