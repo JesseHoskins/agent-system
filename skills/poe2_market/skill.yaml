@@ -1,0 +1,5 @@
+name: poe2_market
+title: PoE2 Market
+description: PoE2 currency/target prices via poe2scout, cached 1h, on-demand only
+category: Gaming
+include_in_prompt: false

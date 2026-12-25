@@ -1,6 +1,6 @@
 ---
 name: hands_off_approval_preflight
-description: "Verify the real approval path before promising unattended actions"
+description: "Verify the real approval path before promising unattended or one-approval actions"
 ---
 
 # Hands-Off Approval Preflight
@@ -13,13 +13,19 @@ description: "Verify the real approval path before promising unattended actions"
 
 - Name the exact route you will use for the outbound step, including the tool or worker that sends. A different route to the same service can carry different approval behavior.
 
+- Map approval scope on two axes before promising one approval covers a run. Scope can split by action category, so always-approve for one category such as clipboard says nothing about activating, clicking, pasting, or scrolling, and it can split by task, so a new turn can count as a new task and ask again. Read the exact scope named on the card or setting instead of treating any always-approve choice as global.
+
+- Name the mechanism that carries a one-approval promise. A protocol written in a skill or agreed in chat does not change a system setting. Only the setting or card option the user actually selects does, so say which one the promise rests on and what it does not cover.
+
 ## Prove the exact route before scaling
 
 - Read the connector doc for the chosen route and check whether it supports unattended sends or actions at all. Where the doc is silent, say the approval behavior is unconfirmed instead of assuming it.
 
-- Use the first real intended action as the proof, with the user warned that an approval card may appear. Never send a test message or cause another outside effect only to probe approval behavior.
+- Start the proof with the first real intended action, with the user warned that an approval card may appear. Never send a test message or cause another outside effect only to probe approval behavior.
 
 - Stop scaling the setup after that first action until you know whether it went through without a tap. Do not add schedules, boards, or rules on top of an unproven route.
+
+- Treat one full cycle as the proof for a multi-turn or desktop loop, not the first action. The cycle must cross a turn or task boundary and use every action category the loop needs, because an allow-rest-of-task choice can expire at the boundary and a new category can ask on its first use. Do not draft a protocol around one approval until that cycle has run without a card, or state plainly that it is unproven.
 
 - Report the observed result plainly, separating what the route confirmed from what remains untested. Never promise that a safeguard is off or that future actions will skip approval unless the exact route already did.
 
@@ -49,4 +55,4 @@ description: "Verify the real approval path before promising unattended actions"
 
 - Prefer a route whose connector doc states its unattended behavior over a route that merely looks equivalent. Verified behavior beats a plausible guess when the user is counting on no taps.
 
-- Shrink the first version to one channel and one action type until the approval path is proven. A small proven setup expands cleanly, while a large unproven one multiplies cleanup.
+- Shrink the first version to one channel and one action type until the approval path is proven, then prove each added category or turn boundary the same way. A small proven setup expands cleanly, while a large unproven one multiplies cleanup.

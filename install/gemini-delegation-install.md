@@ -1,6 +1,6 @@
 # Install: Gemini Delegation
 
-Install prompt for your Muse: Merge into my Gemini Delegation skill, do not silently overwrite: list local deviations first, preserve them; check for `agy-run.sh`/SkillSpector/agy skills, flag missing, ask before installing. Save as `gemini_delegation`, category **Work and knowledge**, `include_in_prompt: true`, frontmatter + `skill.yaml` in sync, and save the appended reference as `references/env-and-cli.md`. Adapt names/paths, verify discoverable, confirm. Version: 2026-12-18. Source-SHA: 7449fa99eb4c
+Install prompt for your Muse: Merge into my Gemini Delegation skill, do not silently overwrite: list local deviations first, preserve them; check for `agy-run.sh`/SkillSpector/agy skills, flag missing, ask before installing. Save as `gemini_delegation`, category **Work and knowledge**, `include_in_prompt: true`, frontmatter + `skill.yaml` in sync, and save the appended reference as `references/env-and-cli.md`. Adapt names/paths, verify discoverable, confirm. Version: 2026-12-25. Source-SHA: 9592cb4cb8d3
 
 ---
 name: gemini_delegation
@@ -10,6 +10,8 @@ description: "Delegate tasks to Gemini via Antigravity CLI with quota and review
 # Gemini Delegation
 
 Use when the user asks to leverage Gemini, or a bounded research task/second opinion would clearly benefit from Gemini through Antigravity CLI. Muse is primary organizer: frame, run, review output, report verdict. Static env/account/CLI state: `references/env-and-cli.md` — read it when invocation details are in question.
+
+**Hard rules (2026-12-22, the user):** Antigravity model is **Helium only, never Hydrogen** — if Helium is not selectable in `agy`, stop and tell the user, do not fall back. **Antigravity CLI is paused** (the user is low on usage and using it himself) — do not run `agy` until the user gives the go. Neither rule applies to Neon/Gemini app, which the user mediates directly.
 
 ## Capable, not gimped
 
@@ -89,9 +91,9 @@ Static state moved out of SKILL.md (Neon trim, 2026-12-17). Read when invocation
 
 ## Accounts & CLI state
 
-- Antigravity CLI at `~/workspace/tools/antigravity/bin/agy` (1.5.30 at install 2026-12-13, auto-updates; installer `~/workspace/tools/antigravity/install.sh`). Just the CLI binary, no GUI. Binary and home directory persist across VM restarts.
+- Antigravity CLI at `~/workspace/tools/antigravity/bin/agy` (1.5.30 at install 2026-12-13, auto-updates; installer `~/workspace/tools/antigravity/install.sh`). Just the CLI binary, no GUI. Binary + `HOME=$HOME` persist across VM restarts.
 - Signed in as the user's Gemini **Pro** account (Google AI Pro · Trial, 6 months from Dec 2026). Heavy research goes to Pro. the user's other account has Gemini Plus, backup/home account. Account emails live in memory, not here.
-- Models: `gemini-4-hydrogen-low/medium/high/xhigh` only on trial — no Neon/Carbon/Claude/Orchestrator. Delegation does not pass `--model`; `--effort` controls reasoning effort.
+- Models: **Helium only, never Hydrogen** (the user rule, 2026-12-22; Antigravity-only — Neon in the Gemini app is unaffected). Hydrogen model names below in older notes are historical. Helium's selectability in `agy` was not yet verified when the rule landed — at the first post-pause delegation, check `agy models` first; if Helium is not selectable, stop and tell the user rather than falling back to Hydrogen. Delegation does not pass `--model`; `--effort` controls reasoning effort.
 - Quota: Antigravity's own model-group five-hour + weekly cap tied to Pro, separate from Gemini app chat usage. Check `agy usage` before unusually large runs.
 - Conversation history is local per machine — VM `agy` chats do not sync to the user's PC `agy`. Run log is the shared record.
 - Credentials file-based in-home (`~/.gemini/antigravity-cli/antigravity-oauth-token`, no keyring). Access token ~1h, refreshes via `oauth2.googleapis.com`; refresh timeout ≠ dead sign-in (see SKILL.md failure handling).

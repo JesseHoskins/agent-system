@@ -10,8 +10,9 @@ Drive the user's Windows PC via Muse desktop Computer use. Routing tiers live in
 ## Scope gate
 Use only when CLI/local files, Cloud Browser, and Brave Extension cannot do it: native Windows apps (Gemini app), multi-monitor window layout, canvas/drag UIs (Excalidraw).
 
-## Monitor map (template — fill in your own)
-Record each monitor: position, resolution/refresh, physical-pixel bounds, scale/DPI, and what lives there. Window frames are physical pixels, origin main top-left; set_window_frame must lie on one monitor. Keep your real coordinates in your local skill copy, never in shared install packages.
+## Monitor map (template — fill in your own, keep the real one local-only)
+Record each monitor: position/orientation, resolution, bounds, refresh rate, and which apps/tasks live there. Note any app-placement preference (e.g. chat apps smaller on the main monitor, not a secondary).
+Window frames are physical pixels, origin main top-left. set_window_frame must lie on one monitor. Personal coordinates stay in your local skill copy, never in a shared repo or install package.
 
 ## Workflows v1
 1. Gemini/Neon brief: activate Gemini, screenshot verify notebook + model tier, paste brief, verify pasted text landed before Return, wait for generation completion before clicking Copy, read reply via observation/Copy button, stop for the user. 1-shot only.
@@ -22,7 +23,7 @@ Record each monitor: position, resolution/refresh, physical-pixel bounds, scale/
 - Element observations go stale fast in Gemini/Mobalytics (placeholder flicker): screenshot + coordinate click fallback.
 - Multi-line clipboard paste works, clipboard restored after; never log the user's pre-existing clipboard contents during restore. Paste receipt may say unverified while text is in field — check observation, then Return separately.
 - Gemini readback: Copy/Copy code button + clipboard.read only. Double-click/drag text selection + Ctrl+C does not take.
-- open_app url: Edge/Chrome only; Brave via browser.navigate strictly for user-authorized canvas/window-layout tasks, never ungranted Brave tabs.
+- open_app url: Edge/Chrome only; Brave via browser.navigate strictly for the user-authorized canvas/window-layout tasks, never ungranted Brave tabs.
 - Activate before input; foreground-only; if the user is using mouse/keyboard, stop and report. End session when done.
 
 ## Hard guardrails

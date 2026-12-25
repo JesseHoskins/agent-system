@@ -1,21 +1,27 @@
 ---
 name: shareable_ranking_pages
-description: "Keep shareable pages, recaps, images, and links on one verified version"
+description: "Keep shareable and reference pages, recaps, images, links, and handoff files on one verified version"
 ---
 
-# Shareable Pages and Handoff Files
+# Shareable and Reference Pages and Handoff Files
 
 ## Freeze one canonical version
+
+- Apply this skill to reference, ops and dashboard pages as well as ranking and data pages. A page that restates rules, commands or metrics drifts the same way a ranking does when its source changes.
 
 - Name the single canonical version before editing. Treat the chat summary, the page, any image or screenshot and the public link as separate copies that can each be stale.
 
 - List every correction or reversal since the last delivered version before applying new ones. State each reversal plainly in the delivery instead of letting the new version silently contradict an earlier claim.
 
-- Check the full set of rows or entries, not only the ones being changed. Confirm nothing is missing, duplicated, left unranked by accident or carrying a score from an older pass.
+- Check the full set of rows or entries, not only the ones being changed. Confirm nothing is missing or duplicated, no entry is left unranked where ranking applies, and none carries a score or value from an older pass.
 
 - Keep every label consistent everywhere it appears. Use the same category names, score labels and tier labels in the summary, the page headings, the chips and the detail panels.
 
 - Mark estimated scores as estimates wherever they are shown. Flag unconfirmed entries as unconfirmed rather than giving them the same precision as sourced ones.
+
+- Label every metric with what it counts and when the cost or value applies. A total that only applies on load, per use or per subset must not read as an always-on or whole-set figure. Name the subset in the panel heading itself, not only in a footnote, when the reader will compare it against a whole-set total from another source.
+
+- Show every field the reader expects in a totals panel, including fields whose value is zero. A hidden zero reads as missing data and makes the neighbouring totals look wrong, even when the underlying math is correct.
 
 ## Read sources completely before claiming a gap
 
@@ -33,13 +39,17 @@ description: "Keep shareable pages, recaps, images, and links on one verified ve
 
 - Keep the requested scope. Do not add trackers, personal details or extra sections to a page meant for sharing, and remove fluff instead of restating the same verdict in several places.
 
-- Verify the edited page at a mobile width as well as desktop. Check alignment of score and rank columns, tap target size and whether heavy blur, shadow or animation effects cause lag.
+- Verify the edited page at a mobile width as well as desktop. Check alignment of score, rank and metric columns, tap target size and whether heavy blur, shadow or animation effects cause lag.
 
 - Recheck the must-survive features after the pass. Restore any control the cleanup removed before delivering.
 
 ## Verify and deliver one version
 
+- Recheck a reference or ops page against any rules or decisions that changed after it was built, before presenting it again or relying on it. Update it, flag the stale sections plainly, or retire it with the user's agreement instead of letting it quietly contradict the newer source.
+
 - Compare the final chat summary against the final page row by row for the entries discussed. Fix any place where the summary and the page disagree before sending either.
+
+- When a builder or another agent makes the page, put the label scope, the must-show fields including zeros, and the canonical source totals in the brief itself, since the builder may not load this skill. Then check the rendered panels against those source totals before delivery. A builder report that the math and layout audit passed does not prove the labels state what was counted.
 
 - Say explicitly whether the public link serves the new version or the previous one. Editing a page does not update its shared link, so re-share when the user wants the link current and confirm the state either way.
 
@@ -49,7 +59,7 @@ description: "Keep shareable pages, recaps, images, and links on one verified ve
 
 - Apply this section whenever a file meant for someone else is patched or revised after an earlier copy was shown, attached or sent. The copy on disk, the copy the user attached elsewhere and the copy the recipient already holds are three separate versions until reconciled.
 
-- Verify the patch in the exact outgoing file before claiming it landed. Read back or diff the changed lines in that file, since a correct edit in one copy does not prove the attached or sent copy carries it.
+- Verify the patch in the exact outgoing file before claiming it landed. Read back or diff the changed lines in that file, since a correct edit in one copy does not prove the attached or sent copy carries it. When the outgoing copy is a remote or published one, verify that copy itself, not the staged or local version.
 
 - Re-attach the current files in the same message that announces the revision. Never tell the user to fetch them from a folder or path, and name which earlier version they supersede.
 
@@ -63,6 +73,6 @@ description: "Keep shareable pages, recaps, images, and links on one verified ve
 
 ## Alternatives for better results
 
-- Ask an independent reviewer or a second source to check the ranking before delivery when the stakes are a launch decision. Outside review catches stale rows and missed changes that self review repeats.
+- Ask an independent reviewer or a second source to check the page before delivery when the stakes are a launch decision. Outside review catches stale rows and missed changes that self review repeats.
 
 - Keep one living page and update it in place rather than creating a new page per revision. A single artifact makes version drift visible instead of multiplying copies.

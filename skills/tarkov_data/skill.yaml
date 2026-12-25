@@ -1,0 +1,5 @@
+name: tarkov_data
+title: Tarkov Data
+description: Tarkov Season 2 item prices, keep/sell, crafts, ammo via tarkov.dev seasonal API, cached 30m, on-demand
+category: Gaming
+include_in_prompt: false

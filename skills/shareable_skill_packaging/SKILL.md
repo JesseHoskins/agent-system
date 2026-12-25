@@ -15,14 +15,14 @@ Use when the user wants to author/trim one of their custom skills, or share a sk
 - Cut: historical narrative, stale dates/SHAs/PR numbers, resolved incident logs, standard-tool explanations, maintainer-only internals the target agent won't operate.
 - Portability: never hardcode a home path — `~/...` in prose/shell, `"$HOME/..."` quoted, `Path.home()` in Python. No `.venv/`, logs, caches, or runtime state inside skill dirs; document how to recreate instead.
 - Narrowest scope: persona → `SOUL.md`, repo conventions → repo `AGENTS.md`, tool policy → that tool's skill, reusable cross-repo workflow → class-level skill. Split client-usage vs operator-maintenance skills when mixed.
-- Safety gates: SkillSpector (`--no-llm`, read findings not just score) before installing/copying any third-party skill or code; mine ideas clean-room by default. After edits, mirror to agent-system and run `scripts/build_catalog.py` (0 warnings/leaks) before calling it done.
+- Safety gates: SkillSpector (`--no-llm`, read findings not just score) before installing/copying any third-party skill or code; mine ideas clean-room by default. After edits, mirror to agent-system and run `scripts/build_catalog.py` (repo-root-relative; in our layout `~/workspace/agent-system-repo/scripts/build_catalog.py`) (0 warnings/leaks) before calling it done.
 
 ## Onboarding rubric (new skill → publishable)
 
-1. **Incubate (intake gate): repeatable workflow, >6 lines of non-obvious procedure, clear use/when-not scope. One-off or trivial → no skill.
-2. **Harden (train first): 1–2 real runs before packaging; rules come from observed misses, not speculation.
-3. **Promote (dual verify): trigger check (fires on the right request, not adjacent ones) + real-run delta vs no skill. Default `include_in_prompt: false`; true only when nothing else triggers it.
-4. **Gate (publish): portable paths, zero personal state, dual frontmatter (`skill.yaml` + `SKILL.md` YAML `name`/`description` kept in sync — `build_catalog.py` parity-checks them), `build_catalog.py` clean (0 warnings/leaks).
+1. **Incubate (intake gate):** repeatable workflow, >6 lines of non-obvious procedure, clear use/when-not scope. One-off or trivial → no skill.
+2. **Harden (train first):** 1–2 real runs before packaging; rules come from observed misses, not speculation.
+3. **Promote (dual verify):** trigger check (fires on the right request, not adjacent ones) + real-run delta vs no skill. Default `include_in_prompt: false`; true only when nothing else triggers it.
+4. **Gate (publish):** portable paths, zero personal state, dual frontmatter (`skill.yaml` + `SKILL.md` YAML `name`/`description` kept in sync — `build_catalog.py` parity-checks them), `build_catalog.py` clean (0 warnings/leaks).
 
 ## Build the install file
 

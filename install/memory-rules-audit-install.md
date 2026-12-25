@@ -1,6 +1,6 @@
-# Install: Memory & Rules Audit
+# Install: Memory Rules Audit
 
-Install prompt for your Muse: Save as custom skill `memory_rules_audit`, category **Work and knowledge**, `include_in_prompt: false` (manual only; add one-line AGENTS.md trigger). Keep frontmatter + matching `skill.yaml`. Adapt names/paths, verify discoverable, confirm. Version: 2026-12-18. Source-SHA: 67285a338c33
+Install prompt for your Muse: Save as custom skill `memory_rules_audit`, category **Work and knowledge**, `include_in_prompt: false` (manual only; add one-line AGENTS.md trigger). Keep frontmatter + matching `skill.yaml`. Adapt names/paths, verify discoverable, confirm. Version: 2026-12-25. Source-SHA: 518c2105d753
 
 ---
 name: memory_rules_audit
@@ -15,6 +15,11 @@ Use when the user asks for a memory/rules/skills audit. The standing rule in `~/
 
 - Measure `~/MEMORY.md`, `~/AGENTS.md`, `~/USER.md` (bytes/lines); list custom skills with category, `include_in_prompt`, line count. Run `python3 ~/workspace/agent-system-repo/scripts/build_catalog.py --check` for catalog validation/leak scan.
 - Find longest entries; layered history with superseded states readable as current is the usual bloat pattern.
+- Deterministic sizes only: `wc -c -l ~/MEMORY.md ~/AGENTS.md ~/USER.md` — report exact numbers, never estimate. Flag growth vs last audit; no arbitrary budget until Muse injection ceiling is verified.
+- Correction-propagation sample: pick 2-3 most recent corrections; grep active truth files only (~/MEMORY.md, ~/AGENTS.md, ~/workspace/custom-skills/*/SKILL.md, active project docs). Exclude logs, archives, daily notes, dated historical entries. Report hits as proposed fixes.
+- Self-improvement notes: read ~/workspace/self_improvement/*/NOTES.md modified in last 7 days only (`find ~/workspace/self_improvement -name NOTES.md -mtime -7`).
+- Goal/tracking tidy (report-only): stale, expired, vague; propose close/rename, change nothing.
+- Report cap: ~300-400 words, KPI line + top findings + proposed diffs.
 - One home per fact: durable facts/preferences `~/MEMORY.md`, working rules `~/AGENTS.md`, identity/communication `~/USER.md` with pointer, not duplication. Flag duplicates/drift.
 
 ## Skill classification

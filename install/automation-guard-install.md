@@ -1,6 +1,6 @@
 # Install: Automation Guard
 
-Install prompt for your Muse: Save as custom skill `automation_guard`, category **Work and knowledge**, `include_in_prompt: true`. Keep frontmatter + matching `skill.yaml`. Adapt names/paths, verify discoverable, confirm. Version: 2026-12-18. Source-SHA: cf584b7ccc3a
+Install prompt for your Muse: Save as custom skill `automation_guard`, category **Work and knowledge**, `include_in_prompt: true`. Keep frontmatter + matching `skill.yaml`. Adapt names/paths, verify discoverable, confirm. Version: 2026-12-25. Source-SHA: 24dda7d9b381
 
 ---
 name: automation_guard
@@ -31,6 +31,12 @@ Use when the user asks for a recurring automation, a watch, or a scheduled check
 - Goal-tied automations expire when the goal completes. Ongoing automations stay open-ended only with a review date.
 - Recurring schedules have no built-in end date, so expiry is enforced by disabling or removing the job — write that into the job's instructions.
 - Stay silent when nothing changed, unless the user asked for a report every run. Report failures, gaps, and rate-limit stops instead of retrying around them; set retry limits and do not retry work that may already have taken effect.
+
+## Bounded-task contract (background/heavy runs)
+- Routine interactive runs use built-in defaults (swarm/gemini_delegation caps); no hand-written contract.
+- Background jobs, multi-step write runs, retry loops, and cap overrides require 4 fields in the job/brief: stop condition, budget (max runs/sources/agents), output cap, verifiable exit (deliverable proving completion).
+- Anti-spam: skip-if-nothing, dedup by content hash, frequency cap, quiet hours unless the user asked otherwise.
+- Close-out logging: write once after usage check, or "unmeasured"; never TBD/see-report placeholders. (No duplicate logging prose in swarm — its run-log rule already covers it.)
 
 ## Registry
 

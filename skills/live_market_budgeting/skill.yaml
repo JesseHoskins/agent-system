@@ -1,5 +1,5 @@
 name: live_market_budgeting
 title: Live Market Budgeting
-description: Price Path of Exile 2 trade buy lists against verified currency holdings
-category: Shopping
+description: Price Path of Exile 2 trade buy lists and sell checks against verified currency holdings, live comps, and build fit
+category: Gaming
 include_in_prompt: true

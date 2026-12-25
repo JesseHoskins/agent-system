@@ -52,7 +52,7 @@ Before creating, settle together:
 ## Guard the trigger rules
 
 - This skill and `side_chat_handoff` share one combined trigger rule in `~/AGENTS.md` so suggestions do not overlap or compete.
-- During a Memory & Rules Audit, check whether trigger lines are piling up; if they are, propose folding them into one short "when to suggest what" section.Weekly Memory & Rules Audit cron runs Mondays 08:00 America/New_York (report-only, review 2027-01-07); other audits on request.
+- During a Memory & Rules Audit, check whether trigger lines are piling up; if they are, propose folding them into one short "when to suggest what" section. Weekly Memory & Rules Audit cron runs Mondays 08:00 America/New_York (report-only, review 2027-01-07); other audits on request.
 
 ## Test standard
 

@@ -1,6 +1,6 @@
 # Install: Swarm
 
-Install prompt for your Muse: Save as custom skill `swarm`, category **Work and knowledge**, `include_in_prompt: true`. Keep frontmatter + matching `skill.yaml` (name/title/description/category/include_in_prompt). Adapt names/paths, verify discoverable, confirm. Version: 2026-12-18. Source-SHA: 9a73d52b2003
+Install prompt for your Muse: Save as custom skill `swarm`, category **Work and knowledge**, `include_in_prompt: true`. Keep frontmatter + matching `skill.yaml` (name/title/description/category/include_in_prompt). Adapt names/paths, verify discoverable, confirm. Version: 2026-12-25. Source-SHA: bf6312fbaba1
 
 ---
 name: swarm
@@ -14,7 +14,7 @@ Parallel Muse subagents, coordinated by the main agent. Calibrate sizing from th
 ## Naming: two pools, never confuse them
 
 - **`/swarm`** (typed to Muse) or bare "swarm this" = **Muse subagents**, coordinated by Muse. Default pool.
-- **"Gemini swarm"** = Antigravity CLI `/swarm` inside `agy` (Hydrogen quota, steep overhead, ask the user first, parallel build/audit only). Rules live in the Gemini Delegation skill.
+- **"Gemini swarm"** = Antigravity CLI `/swarm` inside `agy` (Helium quota — Helium only, never Hydrogen, per 2026-12-22 rule; steep overhead, ask the user first, parallel build/audit only). Rules live in the Gemini Delegation skill.
 - Report headers always name the pool: "Swarming N Muse subagents: ..." vs "Gemini swarm via agy: ...".
 
 ## Triggers
@@ -36,6 +36,7 @@ Parallel Muse subagents, coordinated by the main agent. Calibrate sizing from th
 - **6 (provisional default Split size):** size to independent facets first (typically 4–6) — never pad a 3–4 facet task up to 6. 6 is modal habit that hasn't failed, not a proven optimum vs 4; useful/total log data will settle it.
 - **8:** wide research only, many independent tracks, synthesis is a report.
 - **9+:** only truly independent numerous tracks; confirm with the user first, say why. Handle ad hoc (e.g. two waves of 6); no sub-coordinators until a task actually needs them.
+- **Wonder trial (2026-12-25):** the user upgraded to Muse Wonder/Power on 2026-12-25. The 2–8 sizing evidence stands — it came from facet quality, not model limits — but 10–12 track runs on genuinely facet-heavy tasks are on trial: explicit confirm (per 9+ rule), log useful/total as usual, and only propose raising the cap after 2–3 trials stay high-yield. Do not raise the cap on model vibes alone.
 
 ## Rules
 
@@ -48,7 +49,7 @@ Parallel Muse subagents, coordinated by the main agent. Calibrate sizing from th
 
 ## Gemini routing (coordinator level only)
 
-Subagents never spawn their own `agy` calls (quota bursts, scratch collisions, effort discipline). Coordinator picks one pattern:
+Subagents never spawn their own `agy` calls (quota bursts, scratch collisions, effort discipline). **Pause gate (2026-12-22): while Antigravity delegation is paused (the user's rule — low usage, he's using it himself, resume only on his go), Patterns 1–3 are suspended; run Muse-only swarms.** When delegation is live, coordinator picks one pattern:
 
 1. **Gemini as one track:** N-1 Muse subagents + 1 Gemini delegation. Patience window scales with the ask: a fast sanity-check track can land in ~12s; heavy crosscheck/deep-research runs ~200s+. Never close it as a straggler on Muse timing; synthesize Muse tracks first, fold Gemini in when it lands. Don't under-use cheap fast tracks by assuming every Gemini call costs 3–4 minutes.
 2. **Gemini first, swarm second (Pattern 2, on trial):** for ambiguous/unfamiliar research where the right tracks aren't known yet — Gemini fast framing (taxonomy, top unknowns, 4–6 hypotheses), then Muse Split fans out on those tracks. Two deliberate trials; keep only if framing changes ≥2 tracks or prevents a framing trap, else drop the pattern. Log the verdict per trial.

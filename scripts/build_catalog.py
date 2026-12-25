@@ -6,8 +6,9 @@ REPO = Path(__file__).resolve().parent.parent
 FIELDS = ("name", "title", "description", "category", "include_in_prompt")
 CATEGORIES = [("work-and-knowledge", "Work and knowledge", "Work & Knowledge", "Core workflows for delegation, parallel subagents, reviews, workspace organization, auditing, and desktop control."),
               ("creation", "Creation", "Creation", "Workflows for building lean web interfaces and keeping shareable outputs synced to one verified version."),
-              ("shopping", "Shopping", "Shopping", "Personal market-budgeting workflow for pricing buy lists against verified holdings.")]
-TEMPLATE_ONLY = {"desktop_pc_control", "live_market_budgeting", "shareable_skill_packaging"}
+              ("shopping", "Shopping", "Shopping", "Personal market-budgeting workflow for pricing buy lists against verified holdings."),
+              ("gaming", "Gaming", "Gaming", "Game data lookups: live prices, crafts, and keep/sell checks from game APIs, on demand.")]
+TEMPLATE_ONLY = {"desktop_pc_control", "live_market_budgeting", "shareable_skill_packaging", "poe2_market", "tarkov_data"}
 INSTALL_PKG = {"swarm": "install/swarm-install.md", "gemini_delegation": "install/gemini-delegation-install.md", "automation_guard": "install/automation-guard-install.md", "memory_rules_audit": "install/memory-rules-audit-install.md"}
 LEAKS = [r"[\w.+-]+@gmail\.com", r"C:\\Users\\", r"/Users/", r"/home/[a-z][\w-]*",
          r"(?i)(api[_-]?key|token|secret)\s*[:=]\s*['\"][^'\"]{8,}"]
