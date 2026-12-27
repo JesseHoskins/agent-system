@@ -7,7 +7,7 @@ description: "Delegate tasks to Gemini via Antigravity CLI with quota and review
 
 Use when the user asks to leverage Gemini, or a bounded research task/second opinion would clearly benefit from Gemini through Antigravity CLI. Muse is primary organizer: frame, run, review output, report verdict. Static env/account/CLI state: `references/env-and-cli.md` — read it when invocation details are in question.
 
-**Hard rules (2026-12-22, the user):** Antigravity model is **Helium only, never Hydrogen** — if Helium is not selectable in `agy`, stop and tell the user, do not fall back. **Antigravity CLI is paused** (the user is low on usage and using it himself) — do not run `agy` until the user gives the go. Neither rule applies to Neon/Gemini app, which the user mediates directly.
+**Hard rule (2026-12-22):** Antigravity model is **Helium only, never Hydrogen** — if Helium is not selectable in `agy`, stop and tell Jesse, do not fall back. The Dec 22 Antigravity pause was **lifted on 2026-12-25** (usage open) — delegation is live again under the normal gates below. This rule does not apply to Neon/Gemini app, which Jesse mediates directly.
 
 ## Capable, not gimped
 

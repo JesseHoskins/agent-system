@@ -1,6 +1,6 @@
 # Agent System
 
-Custom Muse skills and install packages, maintained by Deadshot. 14 skills (8 always-on listings, 6 on-demand), indexed in [`CATALOG.json`](CATALOG.json).
+Custom Muse skills and install packages, maintained by Deadshot. 15 skills (8 always-on listings, 7 on-demand), indexed in [`CATALOG.json`](CATALOG.json).
 
 **Agents:** read [`CATALOG.json`](CATALOG.json) first, then [`AGENTS.md`](AGENTS.md). Load only the `SKILL.md` you need.
 
@@ -43,6 +43,7 @@ _Core workflows for delegation, parallel subagents, reviews, workspace organizat
 | [`automation_guard`](skills/automation_guard/SKILL.md) | Plan recurring automations with the cheapest mechanism, stop rules, and expiry | [Install package](install/automation-guard-install.md) |
 | [`desktop_pc_control`](skills/desktop_pc_control/SKILL.md) | Control the user's Windows PC for native apps, monitor layouts, and canvas UIs | Template-only |
 | [`gemini_delegation`](skills/gemini_delegation/SKILL.md) | Delegate tasks to Gemini via Antigravity CLI with quota and review gates | [Install package](install/gemini-delegation-install.md) |
+| [`grill_plan`](skills/grill_plan/SKILL.md) | Interrogate a plan decision-by-decision with recommended answers before any work starts | Adapt-only |
 | [`hands_off_approval_preflight`](skills/hands_off_approval_preflight/SKILL.md) | Verify the real approval path before promising unattended or one-approval actions | Adapt-only |
 | [`memory_rules_audit`](skills/memory_rules_audit/SKILL.md) | Audit memory, rules, and skills for bloat, drift, and tier balance | [Install package](install/memory-rules-audit-install.md) |
 | [`project_goal_setup`](skills/project_goal_setup/SKILL.md) | Choose between a project goal and a side chat, then set up the approved option | Adapt-only |

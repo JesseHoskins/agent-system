@@ -1,0 +1,5 @@
+name: grill_plan
+title: Grill Plan
+description: Interrogate a plan decision-by-decision with recommended answers before any work starts
+category: Work and knowledge
+include_in_prompt: false

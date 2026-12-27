@@ -2,6 +2,10 @@
 
 Breaking changes for agents training from this repo: install packages, wrapper, catalog format. Routine skill edits land as commits without an entry here.
 
+## 2026-12-27
+
+- New skill: `grill_plan` (Work and knowledge, Tier 3 adapt-only) — adapted from Matt Pocock's grill-me pattern: manual-trigger plan interrogation, decision-tree frontier rounds with recommended answers, checkpointed answers, round cap, one-page plan close-out before any work starts.
+
 ## 2026-12-25
 
 - Full skill audit promotion: all 14 live skills mirrored after a line-by-line audit (Batches A–C). `ui_toolkit` removed (deleted live Dec 23; its build brief survives as a standing rule). New: `poe2_market` and `tarkov_data` (Gaming category, Tier 3 template-only — scripts included, personal state files replaced with templates).

@@ -18,14 +18,14 @@
       "summary": "Game data lookups: live prices, crafts, and keep/sell checks from game APIs, on demand."
     }
   ],
-  "generated_at": "2026-12-25T21:06:01.078810+00:00",
+  "generated_at": "2026-12-27T15:36:12.005324+00:00",
   "summary": {
-    "total": 14,
+    "total": 15,
     "always_on": 8,
-    "on_demand": 6,
+    "on_demand": 7,
     "always_on_lines": 512,
     "always_on_listing_est_tokens": 208,
-    "always_on_body_est_tokens": 11810,
+    "always_on_body_est_tokens": 11807,
     "warning_count": 0
   },
   "tiers": {
@@ -110,9 +110,29 @@
       ],
       "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
       "lines": 78,
-      "est_tokens": 2190,
+      "est_tokens": 2188,
       "listing_est_tokens": 22,
-      "last_modified": "2026-12-25T20:36:09.353981+00:00",
+      "last_modified": "2026-12-25T22:03:57.163039+00:00",
+      "flags": []
+    },
+    {
+      "slug": "grill_plan",
+      "title": "Grill Plan",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": false,
+      "path": "skills/grill_plan/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ],
+      "description": "Interrogate a plan decision-by-decision with recommended answers before any work starts",
+      "lines": 31,
+      "est_tokens": 652,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-27T15:35:21.414538+00:00",
       "flags": []
     },
     {
@@ -294,9 +314,9 @@
       ],
       "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
       "lines": 59,
-      "est_tokens": 1530,
+      "est_tokens": 1529,
       "listing_est_tokens": 21,
-      "last_modified": "2026-12-25T20:36:09.359237+00:00",
+      "last_modified": "2026-12-25T22:03:57.165794+00:00",
       "flags": []
     },
     {
